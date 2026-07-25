@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aidmarketingagency.github.io/nelon-cole-pest-control-shelby-d13/sitemap.xml
