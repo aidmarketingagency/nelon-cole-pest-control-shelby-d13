@@ -338,8 +338,8 @@
 </head>
 <body>
 
-<!-- data-aid-widget-boost snippet (mandatory per spec A3b) -->
-<div data-aid-widget-boost="pest_control" style="display:none"></div>
+<!-- data-aid-widget-boost snippet (mandatory per spec A3b); auto-open delay 20000ms -->
+<div data-aid-widget-boost="pest_control" data-open-delay="20000" style="display:none"></div>
 
 <div class="wrap">
 
@@ -503,7 +503,8 @@
 <script src="https://paymegpt.com/widget.js" data-widget="54722168" async></script>
 
 <!-- AID demo concierge (shared widget 54722168) + data-aid-widget-boost sheeted desktop fix (7/21) -->
-<script src="https://paymegpt.com/widget.js" data-widget="54722168" async></script>
+<!-- boost: auto-open delay 20000ms, sheet mode, fullscreen toggle -->
+<script src="https://paymegpt.com/widget.js" data-widget="54722168" data-aid-widget-boost="1" data-open-delay="20000" async></script>
 
 
   <script src="script.js"></script>
